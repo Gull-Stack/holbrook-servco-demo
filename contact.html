@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | Holbrook Servco - Commercial Boiler Service Utah</title>
+  <meta name="description" content="Contact Holbrook Servco for commercial boiler service in Utah, Idaho & Wyoming. 24/7 emergency service available. Call (801) 555-0123 or request a quote online.">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo">
+        <div class="logo-icon">🔥</div>
+        <div class="logo-text">
+          <span class="logo-name">Holbrook Servco</span>
+          <span class="logo-tagline">Since 1956</span>
+        </div>
+      </a>
+      
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="cleaver-brooks.html">Cleaver Brooks</a></li>
+        <li><a href="contact.html" class="nav-cta active">Contact Us</a></li>
+      </ul>
+      
+      <div class="mobile-toggle" onclick="toggleNav()">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page Header -->
+  <header class="page-header">
+    <div class="page-header-content">
+      <span class="section-label">Get In Touch</span>
+      <h1>Let's <span class="highlight">Talk</span></h1>
+      <p>Whether you need emergency service, want a quote, or just have questions—we're here to help.</p>
+    </div>
+  </header>
+
+  <!-- Contact Section -->
+  <section class="contact-section">
+    <div class="contact-container">
+      
+      <div class="contact-info">
+        <h2>Contact <span class="highlight">Information</span></h2>
+        <p>Reach out by phone, email, or fill out the form. For emergencies, call our 24/7 line—we'll dispatch a technician immediately.</p>
+        
+        <div class="contact-methods">
+          <div class="contact-method">
+            <div class="method-icon">📞</div>
+            <div class="method-details">
+              <h4>Phone</h4>
+              <p><a href="tel:+18015550123">(801) 555-0123</a></p>
+            </div>
+          </div>
+          
+          <div class="contact-method">
+            <div class="method-icon">🚨</div>
+            <div class="method-details">
+              <h4>24/7 Emergency Line</h4>
+              <p><a href="tel:+18015550199">(801) 555-0199</a></p>
+            </div>
+          </div>
+          
+          <div class="contact-method">
+            <div class="method-icon">✉️</div>
+            <div class="method-details">
+              <h4>Email</h4>
+              <p><a href="mailto:service@holbrookservco.com">service@holbrookservco.com</a></p>
+            </div>
+          </div>
+          
+          <div class="contact-method">
+            <div class="method-icon">📍</div>
+            <div class="method-details">
+              <h4>Main Office</h4>
+              <p>Salt Lake City, Utah</p>
+            </div>
+          </div>
+        </div>
+        
+        <div class="service-areas">
+          <h3>Service Areas</h3>
+          <div class="area-list">
+            <span class="area-tag">🏔️ Utah (Statewide)</span>
+            <span class="area-tag">🌲 Idaho (Statewide)</span>
+            <span class="area-tag">🦬 Wyoming (Statewide)</span>
+          </div>
+          <p style="margin-top: 1rem; font-size: 0.95rem;">We service commercial facilities throughout all three states. If you're unsure whether you're in our service area, just ask—we'll make it work.</p>
+        </div>
+      </div>
+      
+      <div class="contact-form-container">
+        <h3>Request a <span class="accent-text">Quote</span> or Service</h3>
+        
+        <form action="#" method="POST">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="firstName">First Name *</label>
+              <input type="text" id="firstName" name="firstName" required>
+            </div>
+            <div class="form-group">
+              <label for="lastName">Last Name *</label>
+              <input type="text" id="lastName" name="lastName" required>
+            </div>
+          </div>
+          
+          <div class="form-row">
+            <div class="form-group">
+              <label for="email">Email *</label>
+              <input type="email" id="email" name="email" required>
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone *</label>
+              <input type="tel" id="phone" name="phone" required>
+            </div>
+          </div>
+          
+          <div class="form-group">
+            <label for="company">Company / Facility Name</label>
+            <input type="text" id="company" name="company">
+          </div>
+          
+          <div class="form-group">
+            <label for="service">Service Needed *</label>
+            <select id="service" name="service" required>
+              <option value="">Select a service...</option>
+              <option value="installation">New Installation</option>
+              <option value="repair">Repair Service</option>
+              <option value="maintenance">Preventive Maintenance</option>
+              <option value="emergency">Emergency Service</option>
+              <option value="quote">Equipment Quote</option>
+              <option value="consultation">Consultation</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+          
+          <div class="form-group">
+            <label for="state">State *</label>
+            <select id="state" name="state" required>
+              <option value="">Select your state...</option>
+              <option value="utah">Utah</option>
+              <option value="idaho">Idaho</option>
+              <option value="wyoming">Wyoming</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+          
+          <div class="form-group">
+            <label for="message">Tell Us About Your Needs</label>
+            <textarea id="message" name="message" placeholder="Describe your project, equipment, or questions..."></textarea>
+          </div>
+          
+          <button type="submit" class="btn btn-primary" style="width: 100%;">
+            Submit Request →
+          </button>
+        </form>
+      </div>
+      
+    </div>
+  </section>
+
+  <!-- Quick Response Promise -->
+  <section class="trust-bar" style="padding: 4rem 2rem;">
+    <div class="trust-container">
+      <div class="trust-item">
+        <div class="trust-icon">⏱️</div>
+        <div class="trust-number">&lt; 24hr</div>
+        <div class="trust-text">Quote Response Time</div>
+      </div>
+      <div class="trust-item">
+        <div class="trust-icon">🚨</div>
+        <div class="trust-number">24/7</div>
+        <div class="trust-text">Emergency Availability</div>
+      </div>
+      <div class="trust-item">
+        <div class="trust-icon">✅</div>
+        <div class="trust-number">Free</div>
+        <div class="trust-text">Consultations</div>
+      </div>
+      <div class="trust-item">
+        <div class="trust-icon">📋</div>
+        <div class="trust-number">No</div>
+        <div class="trust-text">Obligation Quotes</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">
+          <div class="logo-icon">🔥</div>
+          <div class="logo-text">
+            <span class="logo-name">Holbrook Servco</span>
+            <span class="logo-tagline">Since 1956</span>
+          </div>
+        </a>
+        <p>Utah's most trusted commercial boiler service company. Serving Utah, Idaho, and Wyoming with excellence for nearly 70 years.</p>
+        <div class="footer-social">
+          <a href="#" class="social-link">f</a>
+          <a href="#" class="social-link">in</a>
+        </div>
+      </div>
+      
+      <div class="footer-column">
+        <h4>Services</h4>
+        <ul class="footer-links">
+          <li><a href="services.html">Installation</a></li>
+          <li><a href="services.html">Repair & Service</a></li>
+          <li><a href="services.html">Preventive Maintenance</a></li>
+          <li><a href="services.html">Emergency Service</a></li>
+          <li><a href="services.html">Parts & Equipment</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-column">
+        <h4>Company</h4>
+        <ul class="footer-links">
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="cleaver-brooks.html">Cleaver Brooks</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="#">Careers</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-column">
+        <h4>Service Areas</h4>
+        <ul class="footer-links">
+          <li><a href="#">Salt Lake City, UT</a></li>
+          <li><a href="#">Boise, ID</a></li>
+          <li><a href="#">Cheyenne, WY</a></li>
+          <li><a href="#">All of Utah</a></li>
+          <li><a href="#">All of Idaho</a></li>
+          <li><a href="#">All of Wyoming</a></li>
+        </ul>
+      </div>
+    </div>
+    
+    <div class="footer-bottom">
+      <p>&copy; 2024 Holbrook Servco. All rights reserved.</p>
+      <div class="footer-legal">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function toggleNav() {
+      document.querySelector('.nav-links').classList.toggle('active');
+    }
+  </script>
+</body>
+</html>
